@@ -1,0 +1,20 @@
+{
+  "name": "theeternalflame",
+  "version": "1.0.0",
+  "description": "这是一份整理好的 **《永恒的烛光 (The Eternal Flame)》** 产品文档。这个项目不仅是技术挑战，更是一场关于“集体责任感”的社会学实验。",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "better-sqlite3": "^12.8.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3"
+  }
+}

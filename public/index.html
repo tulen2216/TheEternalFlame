@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>永恒的烛光</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div id="app" class="app">
+      <header class="meta">
+        <div id="epoch">这是第 - 届火种</div>
+        <div id="survival">已延续 00:00:00</div>
+        <div id="guardians">护火者：0</div>
+      </header>
+
+      <main class="candle-stage">
+        <div class="candle">
+          <div id="flame" class="flame"></div>
+          <div class="body"></div>
+          <div class="shadow"></div>
+        </div>
+        <div id="wax-level" class="wax-level">100.00%</div>
+      </main>
+
+      <section id="dark-age-panel" class="dark-age-panel hidden">
+        <p>火种已熄灭，文明重置倒计时：</p>
+        <strong id="countdown">00:00:00</strong>
+      </section>
+
+      <footer class="actions">
+        <input id="nickname" type="text" maxlength="32" placeholder="可选昵称（最多 32 字）" />
+        <button id="add-wax-btn">添蜡</button>
+        <p id="hint" class="hint">存在即维护。</p>
+      </footer>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/app.js"></script>
+  </body>
+  </html>
